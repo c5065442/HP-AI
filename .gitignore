@@ -1,7 +1,0 @@
-﻿.venv/
-__pycache__/
-*.pyc
-.streamlit/secrets.toml
-artifacts/*.joblib
-artifacts/*.pkl
-data/*.csv
